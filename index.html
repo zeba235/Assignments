@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handbage </title>
+<head>
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+    *{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            width: 100vw;
+            padding: 3vh;
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            gap: 2rem;
+            background-color: rgb(7, 7, 43);
+            position: sticky;
+            top: 0;
+
+        }
+        .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: beige;
+    }
+        li{list-style: none;
+            color: white;
+        }
+        li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+     li a:hover {
+      color: #5e5a56;
+    }
+         
+        p{
+            text-align: center;
+            font-size: 1rem;
+            margin-top: 0.3rem;
+        }
+        
+        
+        .main{
+            width: 100vw;
+            height: 180vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(238, 238, 255);
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .first{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 26, 26, 0.89);
+            border-radius: 1rem;
+        }
+        .first img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        .second{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 26, 26, 0.89);
+            border-radius: 1rem;
+        }
+        .second img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        .third{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 25, 25, 0.89);
+            border-radius: 1rem;
+        }
+        .third img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        
+         .fouth{
+            width: 25vw;
+            height: 50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(90, 48, 48, 0.89) ;
+            border-radius: 1rem;
+         }
+        .fourth img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+        }
+        .fifth{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 28, 28, 0.89);
+            border-radius: 1rem;
+        }
+        .fifth img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        .sixth{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 26, 26, 0.89);
+            border-radius: 1rem;
+        }
+        .sixth img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        .seventh{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 26, 26, 0.89);
+            border-radius: 1rem;
+        }
+        .seventh img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        .eighth{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(54, 27, 27, 0.89);
+            border-radius: 1rem;
+        }
+        .eighth img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        .nineth{
+            width: 25vw;
+            height:50vh;
+            background-color: rgb(209, 156, 156);
+            box-shadow: 2px 2px 10px rgba(92, 54, 54, 0.89);
+            border-radius: 1rem;
+        }
+        .nineth img{
+            width: 25vw;
+            height: 40vh;
+            border-radius: 1rem 1rem 0rem 0rem;
+
+        }
+        footer{
+            width: 100vw;
+            height: 3vh;
+            background-color: rgb(207, 220, 235);
+            text-align: center;
+            padding: 1rem;
+        }
+     body {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-family: Arial, sans-serif;
+    }
+    a {
+      margin: 1rem;
+      font-size: 30px;
+      text-decoration: none;
+    }
+    a.facebook { color: #6d7581; }
+    a.twitter { color: #4f585e; }
+    a.instagram { color: #4d4143; }
+    a.google {
+      font-size: 30px;
+      color: #535050; /* Google Red */
+      text-decoration: none;
+    }
+    a.google:hover {
+      color: #0b0e31; /* Google Blue on hover */
+    }
+    a.facebook:hover {
+      color: #090827; /* Facebook Blue on hover */
+    }
+    a.twitter:hover {
+      color: #0c0b3b; /* Twitter Blue on hover */
+    }
+    a.instagram:hover {
+      color: #120b38; /* Instagram Blue on hover */
+    }
+     body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      min-height: 40vh;
+      display: flex;
+      flex-direction: column;
+    .footer {
+      background: #d3cfcfe8;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      margin-top: 1.5rem;
+
+    }
+    .footer a {
+      width:100vw;
+      color: #7a7474;
+      margin: 2rem;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+    .footer a:hover {
+      color: #0c1831;
+    }
+    .footer p {
+      margin-top: 0.5rem;
+      font-size: 1rem;
+      color: #797575;
+    }
+        </style>
+</head>
+     
+<body>
+     <nav>
+        <li><a href="#">HOME</a></li>
+         <li><a href="#">SHOP</a></li>
+      <li><a href="#">PAGES</a></li>
+      <li><a href="#">BLOG</a></li>
+      <li><a href="#">ELEMENTS</a></li>
+      <div class="menu-icon" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    </nav>
+    
+    
+    <div class="main">
+        <div class="first">
+            <img src="handbag1.jpg">
+            <p>Handbag</p>
+            <p>25$</p>
+        </div>
+        
+       <div class="second">
+            <img src="handbad2.jpg">
+            <p>Handbag</p>
+            <p>25$</p>
+       </div>
+       <div class="third">
+            <img src="handbag3.jpg">
+            <p>Handbag</p>
+            <p>25&</p>
+       </div>
+       <div class="fifth">
+        <img src="handbag5.jpg">
+        <p>Handbag</p>
+        <p>25&</p>
+
+       </div>
+       <div class="sixth">
+        <img src="handbag6.jpg">
+        <p>Handbag</p>
+        <p>24&</p>
+    </div>
+       <div class="seventh">
+        <img src="handbag7.jpg">
+        <p>Handbag</p>
+        <p>23&</p>
+
+       </div>
+       <div class="eighth">
+        <img src="handbag8.jpg">
+        <p>Handbag</p>
+         <p>25$</p>
+       </div>
+         <div class="nineth">
+            <img src="handbag9.jpg">
+            <p>Handbag</p>
+            <p>22$</p>
+
+         </div>
+<footer class="site-footer">
+    <!--Social Icons-->
+    <div class="footer-social">
+        
+ 
+  <a href="https://facebook.com" target="_blank" class="facebook">
+    <i class="fa-brands fa-facebook"></i>
+  </a>
+
+  
+  <a href="https://twitter.com" target="_blank" class="twitter">
+    <i class="fa-brands fa-twitter"></i>
+  </a>
+
+  
+  <a href="https://instagram.com" target="_blank" class="instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a> 
+      
+  <a href="https://www.google.com" target="_blank" class="google">
+    <i class="fa-brands fa-google"></i>
+  </a> 
+  </div> 
+
+  <!--Footer Link-->
+  <div class="footer link">
+    
+      <a href="#">Home</a> |
+      <a href="#">Shop</a> |
+      <a href="#">Services</a> |
+      <a href="#">Contact</a> |
+      <a href="#">Privacy Policy</a>
+    
+  </div>
+    <p>Copyright &copy; 2025, Disgned and Devoloped by Aptech.All rights reserved..</p>
+  
+  </footer>
+</body>
+</html>
